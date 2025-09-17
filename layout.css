@@ -1,0 +1,183 @@
+/* ===== Global width ===== */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ===== Mobile-first: alt er én kolonne som udgangspunkt ===== */
+.grid1_2-1,
+.grid2_1-1,
+.grid3_1-1,
+.grid4_5-3,
+.grid5_2-3,
+.grid6_3-2,
+.grid7_1-1,
+.grid9_1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+/* Liste/galleri – mobil */
+.grid8_1-1-1-1 ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+.grid8_1-1-1-1 li {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  background: #fff;
+}
+.grid8_1-1-1-1 img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  aspect-ratio: 4 / 3;
+}
+
+/* Basale hjælpeklasser */
+.grid1-billede img,
+.grid2-billede img,
+.grid3-billede img,
+.grid5-billede img,
+.grid6-billede img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.flex-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Desktop-layout (tilbage til “original”-opsætningen) ===== */
+@media (min-width: 799px) {
+  /* index.html */
+  .grid1_2-1 {
+    grid-template-columns: 2fr 1fr; /* tekst + billede */
+  }
+
+  .grid2_1-1 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* min_computer.html */
+  .grid3_1-1 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* operativsystemer.html */
+  .grid4_5-3 {
+    grid-template-columns: 5fr 3fr; /* venstre kolonne større */
+    gap: 10px;
+    margin: 5px 0;
+    align-items: center;
+  }
+
+  .grid5_2-3 {
+    grid-template-columns: 2fr 3fr; /* billede/overskrift + tekst */
+    gap: 10px;
+    margin: 5px 0;
+    align-items: center;
+    min-width: 0;
+  }
+
+  .grid6_3-2 {
+    grid-template-columns: 3fr 2fr; /* tablet/mobil sektion */
+    gap: 10px;
+    margin: 5px 0;
+    align-items: center;
+    min-width: 0;
+  }
+
+  .grid6-tekst {
+    order: -1;
+  } /* tekst før billede på desktop hvis ønsket */
+
+  /* galleri.html */
+  .grid7_1-1 {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 20px;
+    align-items: start;
+  }
+  .grid7-title {
+    padding: 24px;
+  }
+  .grid7-title h1 {
+    font-size: 6rem;
+    margin: 0;
+  }
+  .grid7-tekst {
+    max-width: 65ch;
+    margin: 0 0 6px;
+  }
+
+  .grid8_1-1-1-1 ul {
+    grid-template-columns: 1fr 1fr 1fr 1fr; /* 4 kolonner */
+    gap: 10px;
+  }
+  /* valgfrie fremhævninger */
+  .box01 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+  }
+  .box02 {
+    grid-column: 3 / 4;
+    grid-row: 1;
+  }
+  .box03 {
+    grid-column: 4 / 5;
+    grid-row: 1;
+  }
+  .box04 {
+    grid-column: -3 / -1;
+    grid-row: 2;
+  }
+  .box05 {
+    grid-column: 1 / 2;
+    grid-row: 5;
+  }
+  .box06 {
+    grid-column: -4 / -1;
+    grid-row: 5;
+  }
+
+  /* komponenter.html */
+  .grid9_1-1-1 {
+    grid-template-columns: 1fr 1fr 1fr; /* 3 kolonner */
+    column-gap: 2em;
+  }
+  .flex-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .flex-col img:last-child {
+    margin-top: auto;
+  }
+}
+
+/* ===== Tablet/bredder mellem mobil og desktop ===== */
+@media (max-width: 640px) {
+  /* galleri: 2 kolonner på små skærme */
+  .grid8_1-1-1-1 ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Ekstra small: 1 kolonne i galleriet (allerede sat som default) */
+@media (max-width: 420px) {
+  .grid8_1-1-1-1 ul {
+    grid-template-columns: 1fr;
+  }
+}

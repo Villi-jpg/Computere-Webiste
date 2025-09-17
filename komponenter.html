@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="noindex" />
+    <title>Hardware – Computere Kort Fortalt</title>
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="layout.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="knap">Start</a></li>
+          <li><a href="min_computer.html" class="knap">Min maskine</a></li>
+          <li><a href="operativsystemer.html" class="knap">OS</a></li>
+          <li><a href="komponenter.html" class="knap">Hardware</a></li>
+          <li><a href="galleri.html" class="knap">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Bevarer dine grid-klasser fra layout.css -->
+      <section class="grid9_1-1-1 section-blue">
+        <!-- Kolonne 1: CPU / RAM / Lager -->
+        <div class="flex-col">
+          <div>
+            <h1 class="h1-accent">Komponenter</h1>
+            <img src="MMD_photos/komponenter/processor.webp" alt="Processor (CPU) close-up" />
+            <h2 class="accent-left">CPU – hjernen</h2>
+            <p>CPU’en afgør hvor hurtigt din computer kan udføre opgaver. Tænk i balance, ikke kun topfart.</p>
+            <ul>
+              <li><strong>Studie/almindeligt brug:</strong> 6–8 kerner er fint.</li>
+              <li><strong>Kreativt arbejde:</strong> Flere performance-kerner hjælper ved eksport/encoding.</li>
+              <li><strong>Kompatibilitet:</strong> Vælg sokkel/chipset der matcher bundkortet.</li>
+            </ul>
+
+            <h2>RAM – arbejdshukommelse</h2>
+            <p>RAM gør multitasking glat. For lidt RAM føles som “flaskehals”.</p>
+            <ul>
+              <li><strong>Studie/Office:</strong> 16 GB</li>
+              <li><strong>Foto/Video/DAW:</strong> 16–32 GB</li>
+              <li><strong>Gaming/3D:</strong> 32 GB+ ved tunge projekter</li>
+            </ul>
+
+            <h2>Lager – SSD</h2>
+            <p>NVMe SSD giver hurtige loadtider. Brug evt. en ekstern SSD til projekter/backup.</p>
+            <ul>
+              <li><strong>Systemdisk:</strong> 512 GB – 1 TB</li>
+              <li><strong>Projekt/Arkiv:</strong> Ekstern 1–2 TB</li>
+            </ul>
+          </div>
+
+          <div>
+            <img src="MMD_photos/komponenter/grafikkort.webp" alt="Dedikeret grafikkort (GPU)" />
+            <h2>GPU – grafik</h2>
+            <p>Til spil, 3D og tung videoredigering er en dedikeret GPU en stor fordel.</p>
+            <ul>
+              <li><strong>Let redigering/Office:</strong> Integreret grafik er ok.</li>
+              <li><strong>1080p gaming / let 4K:</strong> Mid-range GPU.</li>
+              <li><strong>Tung 4K/3D:</strong> High-end GPU + god køling.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Kolonne 2: Køling -->
+        <div class="flex-col">
+          <div>
+            <figure>
+              <img src="MMD_photos/komponenter/luft.webp" alt="Luftkøler monteret på CPU" />
+              <figcaption>Stille og effektiv luftkøling</figcaption>
+            </figure>
+
+            <h2 class="accent-left">Køling</h2>
+            <h3>Luftkøling</h3>
+            <p>En god luftkøler er billig, enkel og kan være næsten lydløs. Vælg en model med stor køleflade og PWM-blæsere.</p>
+
+            <h3>Vandkøling (AIO)</h3>
+            <p>Lukket vandkøling kan give lavere temperaturer og rent look. Kræver plads til radiator og korrekt montering.</p>
+          </div>
+
+          <div>
+            <figure>
+              <img src="MMD_photos/komponenter/vand.webp" alt="AIO vandkøling med radiator" />
+              <figcaption>Vandkøling (AIO)</figcaption>
+            </figure>
+
+            <h3>Hurtige valg</h3>
+            <ul>
+              <li><strong>Stille kontor-PC:</strong> Luftkøler + lav RPM-kurve.</li>
+              <li><strong>Creator/Gaming:</strong> AIO 240–360 mm eller stor luftkøler.</li>
+              <li><strong>Kompakt kabinet:</strong> Tjek max-højde/længde til køler og GPU.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Kolonne 3: Bundkort, strøm, kompatibilitet -->
+        <div class="flex-col">
+          <div>
+            <figure>
+              <img src="MMD_photos/komponenter/motherboard1.webp" alt="Bundkort med sokkel og RAM-slots" />
+              <figcaption>Bundkort – alt mødes her</figcaption>
+            </figure>
+
+            <h2 class="accent-left">Bundkort</h2>
+            <p>Bundkortet forbinder det hele. Tjek <em>socket</em>, <em>chipset</em>, og hvor mange M.2/PCIe-pladser du har brug for.</p>
+
+            <h2>Strømforsyning</h2>
+            <p>En god PSU giver stabilitet og mindre coil-whine.</p>
+            <ul>
+              <li><strong>Effekt:</strong> 550–850 W afhængigt af GPU/CPU.</li>
+              <li><strong>Certificering:</strong> 80+ Gold (eller bedre) for effektivitet.</li>
+              <li><strong>Modulær:</strong> Nemmere kabelhåndtering.</li>
+            </ul>
+          </div>
+
+          <div>
+            <img src="MMD_photos/komponenter/motherboard2.webp" alt="Bundkort detalje med M.2 slot" />
+            <h3>Kompatibilitet – tjekliste</h3>
+            <ul>
+              <li>CPU ↔ bundkort (socket/chipset)</li>
+              <li>RAM-type/hastighed understøttes?</li>
+              <li>Plads til køler og GPU i kabinettet?</li>
+              <li>PSU-effekt og de rigtige stik?</li>
+              <li>Antal M.2/PCIe/USB efter behov?</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Viktor Spangholt</p>
+    </footer>
+  </body>
+</html>

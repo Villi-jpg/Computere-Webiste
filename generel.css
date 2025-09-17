@@ -1,0 +1,197 @@
+:root {
+  --bg: #2b0040; /* dyb lilla baggrund */
+  --surface: #ffffff; /* kort/nav */
+  --text: #0f172a; /* mørk tekst TIL KORT/SEKTIONER */
+  --muted: #64748b; /* sekundær tekst (på kort) */
+  --primary: #2563eb; /* blå */
+  --primary-ink: #0b3b9e; /* mørkere blå til hover/focus */
+  --accent: #f59e0b; /* gylden accent */
+  --border: #e5e7eb; /* lyse linjer */
+  --radius: 12px;
+  --shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+}
+
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg); /* LILLA BAGGRUND */
+  color: #f1f5f9; /* lys tekst udenfor kort */
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  line-height: 1.6;
+}
+
+/* Sektioner/kort: altid hvid baggrund + mørk tekst for læsbarhed */
+section {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin: 0.75rem;
+  box-shadow: var(--shadow);
+}
+
+/* ===== Typografi ===== */
+h1,
+h2 {
+  margin: 0 0 0.6rem;
+  line-height: 1.2;
+}
+h1 {
+  font-weight: 800;
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  color: var(--text); /* mørk på hvidt kort */
+  text-align: left;
+}
+h2 {
+  font-weight: 700;
+  font-size: clamp(1.25rem, 2.4vw, 1.75rem);
+  color: var(--text);
+}
+p {
+  margin: 0.75rem 0;
+  font-size: 1rem;
+}
+small,
+.muted {
+  color: var(--muted);
+}
+
+/* ===== Links & knapper ===== */
+a {
+  text-decoration: none;
+  color: var(--primary);
+}
+a:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  border-radius: 8px;
+}
+
+.knap {
+  display: inline-block;
+  background: var(--primary);
+  color: #fff;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0.55rem 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  box-shadow: var(--shadow);
+  transition: transform 0.05s ease, filter 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.knap:hover {
+  filter: brightness(0.97);
+}
+.knap:active {
+  transform: translateY(1px);
+}
+.knap:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+}
+
+/* ===== Header / Navigation ===== */
+header {
+  background: var(--surface); /* hvid mod lilla baggrund */
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.12);
+}
+header ul {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  list-style: none;
+  padding: 0.6rem;
+  margin: 0;
+}
+header li a {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  padding: 0.55rem 0.9rem;
+  border-radius: 10px;
+  transition: border-color 0.2s ease, outline 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+header li a:hover {
+  border-color: var(--primary);
+  color: var(--primary-ink);
+  outline: 2px solid rgba(37, 99, 235, 0.12);
+}
+header li a.knap {
+  background: var(--primary);
+  color: #fff;
+  border-color: transparent;
+}
+header li a.knap:hover {
+  color: #fff;
+  background: var(--primary-ink);
+  outline: none;
+}
+
+/* ===== Billeder, lister, mm. ===== */
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+figure {
+  margin: 0;
+}
+figcaption {
+  text-align: center;
+  font-style: italic;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Definition list (Stats) */
+dl {
+  margin: 0.5rem 0;
+}
+dt {
+  font-weight: 700;
+}
+dd {
+  margin: 0.15rem 0 0.6rem;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: var(--surface); /* hvid mod lilla baggrund */
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  margin-top: 1.25rem;
+}
+
+/* ===== Blå accenter (du bruger dem allerede i HTML) ===== */
+.section-blue {
+  background: linear-gradient(135deg, #eaf2ff 0%, #f4f8ff 100%);
+  border-color: #cfe0ff;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.1);
+}
+.h1-accent {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(37, 99, 235, 0.12);
+  color: var(--text);
+  border: 1px solid rgba(37, 99, 235, 0.35);
+  border-radius: 14px;
+  box-shadow: inset 0 -2px 0 rgba(37, 99, 235, 0.18);
+}
+.accent-left {
+  border-left: 4px solid #2563eb;
+  padding-left: 0.9rem;
+}
